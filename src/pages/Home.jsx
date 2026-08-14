@@ -7,6 +7,7 @@ import {
   homeReviews,
   stats,
 } from '../data/siteData'
+import { imgUrl } from '../lib/imgUrl'
 
 const badgeIcons = { star: Star, flame: Flame, crown: Crown }
 const whyIcons = { sprout: Sprout, coffee: Coffee, users: Users }
@@ -66,7 +67,7 @@ export default function Home() {
               >
                 <div className="relative h-64 overflow-hidden">
                   <img
-                    src={item.image}
+                    src={imgUrl(item.image)}
                     alt={item.title}
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
@@ -92,7 +93,7 @@ export default function Home() {
       {/* About */}
       <section className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-2">
         <img
-          src="/images/about.png"
+          src={imgUrl('/images/about.png')}
           alt="Coffee shop interior"
           className="rounded-2xl object-cover shadow-lg"
         />
@@ -157,7 +158,7 @@ export default function Home() {
           </ul>
         </div>
         <img
-          src="/images/environment.png"
+          src={imgUrl('/images/environment.png')}
           alt="Coffee shop environment"
           className="rounded-2xl object-cover shadow-lg"
         />

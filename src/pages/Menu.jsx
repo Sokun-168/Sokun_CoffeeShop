@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Search, Star, X } from 'lucide-react'
 import { menuCategories, beanOrigins, openingHours, menuStats } from '../data/siteData'
 import { fetchMenuItems } from '../lib/menuApi'
+import { imgUrl } from '../lib/imgUrl'
 
 export default function Menu() {
   const [active, setActive] = useState('all')
@@ -91,7 +92,7 @@ export default function Menu() {
             {filtered.map((item) => (
               <div key={item.id} className="overflow-hidden rounded-xl bg-white shadow-md">
                 <img
-                  src={item.image_url}
+                  src={imgUrl(item.image_url)}
                   alt={item.name}
                   className="h-48 w-full object-cover"
                 />
@@ -124,7 +125,7 @@ export default function Menu() {
             </p>
           </div>
           <img
-            src="/images/popular-latte.png"
+            src={imgUrl('/images/popular-latte.png')}
             alt="Caramel Latte"
             className="rounded-xl object-cover shadow-lg"
           />
@@ -139,7 +140,7 @@ export default function Menu() {
             {beanOrigins.map((origin) => (
               <div key={origin.country}>
                 <img
-                  src={origin.image}
+                  src={imgUrl(origin.image)}
                   alt={`${origin.country} coffee beans`}
                   className="mx-auto mb-4 h-36 w-36 rounded-full object-cover shadow-md"
                 />

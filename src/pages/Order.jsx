@@ -4,6 +4,7 @@ import { Ban, CheckCircle2, Clock, Trash2 } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { fetchMenuItems } from '../lib/menuApi'
 import { cancelOrder, deleteOrder, fetchMyOrders, placeOrder } from '../lib/ordersApi'
+import { imgUrl } from '../lib/imgUrl'
 
 const statusStyles = {
   pending: { label: 'Pending', icon: Clock, className: 'bg-amber-50 text-amber-600' },
@@ -153,7 +154,7 @@ export default function Order() {
                 {menuItems.map((item) => (
                   <div key={item.id} className="rounded-xl bg-white p-4 shadow-md">
                     <img
-                      src={item.image_url}
+                      src={imgUrl(item.image_url)}
                       alt={item.name}
                       className="mb-3 h-32 w-full rounded-lg object-cover"
                     />

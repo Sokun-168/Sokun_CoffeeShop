@@ -1,4 +1,5 @@
 import { FaFacebook, FaTelegram, FaYoutube } from 'react-icons/fa'
+import { imgUrl } from '../lib/imgUrl'
 
 export default function About() {
   return (
@@ -30,7 +31,7 @@ export default function About() {
             </p>
           </div>
           <img
-            src="/images/coffee-make.png"
+            src={imgUrl('/images/coffee-make.png')}
             alt="Our premium coffee roaster"
             className="h-full w-full rounded-2xl object-cover shadow-lg"
           />
@@ -43,12 +44,12 @@ export default function About() {
           </h2>
           <div className="grid gap-6 sm:grid-cols-2">
             <img
-              src="/images/certificate1.png"
+              src={imgUrl('/images/certificate1.png')}
               alt="Certificate 1"
               className="rounded-xl object-cover shadow-md"
             />
             <img
-              src="/images/certificate2.png"
+              src={imgUrl('/images/certificate2.png')}
               alt="Certificate 2"
               className="rounded-xl object-cover shadow-md"
             />
@@ -73,7 +74,7 @@ export default function About() {
           <div className="grid items-center gap-8 md:grid-cols-3">
             <div className="text-center">
               <img
-                src="/images/CEO.JPG"
+                src={imgUrl('/images/CEO.JPG')}
                 alt="Heang Sokun"
                 className="mx-auto h-44 w-44 rounded-full object-cover shadow-sm"
               />

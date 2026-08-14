@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Pencil, Plus, Trash2, X } from 'lucide-react'
 import { createMenuItem, deleteMenuItem, fetchMenuItems, updateMenuItem } from '../../lib/menuApi'
+import { imgUrl } from '../../lib/imgUrl'
 
 const categories = ['coffee', 'tea', 'bakery', 'desserts']
 
@@ -248,7 +249,7 @@ export default function AdminMenuItems() {
                   <td className="flex items-center gap-3 px-4 py-3">
                     {item.image_url && (
                       <img
-                        src={item.image_url}
+                        src={imgUrl(item.image_url)}
                         alt={item.name}
                         className="h-10 w-10 rounded-md object-cover"
                       />

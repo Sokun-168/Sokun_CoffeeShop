@@ -3,6 +3,7 @@ import { Coffee, Sofa, Cookie } from 'lucide-react'
 import { FaInstagram } from 'react-icons/fa'
 import { galleryFilters, contactInfo } from '../data/siteData'
 import { fetchGalleryItems } from '../lib/galleryApi'
+import { imgUrl } from '../lib/imgUrl'
 
 const tagIcons = { coffee: Coffee, space: Sofa, treats: Cookie }
 
@@ -67,7 +68,7 @@ export default function Gallery() {
                   className="group relative h-72 overflow-hidden rounded-xl shadow-md"
                 >
                   <img
-                    src={item.image_url}
+                    src={imgUrl(item.image_url)}
                     alt={item.title}
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />

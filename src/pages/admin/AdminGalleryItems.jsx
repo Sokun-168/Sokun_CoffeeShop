@@ -6,6 +6,7 @@ import {
   fetchGalleryItems,
   updateGalleryItem,
 } from '../../lib/galleryApi'
+import { imgUrl } from '../../lib/imgUrl'
 
 const tags = ['coffee', 'space', 'treats']
 
@@ -211,7 +212,7 @@ export default function AdminGalleryItems() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item) => (
             <div key={item.id} className="overflow-hidden rounded-xl border border-coffee-100">
-              <img src={item.image_url} alt={item.title} className="h-36 w-full object-cover" />
+              <img src={imgUrl(item.image_url)} alt={item.title} className="h-36 w-full object-cover" />
               <div className="p-3">
                 <p className="font-semibold text-coffee-800">{item.title}</p>
                 <p className="text-xs capitalize text-coffee-700/50">{item.tag}</p>
